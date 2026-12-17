@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如果澳門 If Macau Vibe｜澳門粵語 3D 腦洞短片訂制</title>
+<meta name="description" content="《如果澳門》澳門粵語 3D 腦洞短片：抖音 16 集累計播放逾 150 萬。訂制短片：專屬訂制一集、頻道合作、長期合作。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1220; --ink2:#0D1524; --paper:#F4EFE4; --muted:#A7B0BF;
+  --line:rgba(244,239,228,.14); --gold:#C9A86A; --yellow:#FFD60A;
+  --card:rgba(255,255,255,.04); --cardline:rgba(255,255,255,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,var(--ink),var(--ink2));color:var(--paper);
+  font-family:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  font-size:14.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* Hero */
+.hero{position:relative;overflow:hidden}
+.topbar{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:18px 20px 8px}
+.topbar .brand{font-weight:900;font-size:19px}
+.topbar .dm{border:1px solid rgba(244,239,228,.55);border-radius:999px;padding:9px 18px;font-weight:700;font-size:14.5px}
+.hero-inner{max-width:1080px;margin:0 auto;padding:26px 20px 18px}
+.eyebrow{color:var(--muted);font-size:14px;font-weight:700;letter-spacing:.06em;margin-bottom:12px}
+.hero h1{font-size:clamp(56px,15vw,96px);font-weight:900;letter-spacing:-.02em;line-height:1.08}
+.hero h1 .hl{background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-position:0 92%;background-size:100% .16em;padding:0 2px}
+.hero p.sub{margin-top:16px;font-size:clamp(16px,4.4vw,20px);color:#E9E2D2;line-height:1.65}
+.hero p.sub b{color:var(--paper)}
+.stats{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--muted);line-height:1.9}
+.stats b{color:var(--paper);font-weight:900;font-size:1.35em}
+.stats .sep{display:inline-block;width:22px}
+.cta-row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px}
+.btn-y{background:var(--yellow);color:#141414}
+.btn-o{border:1px solid rgba(244,239,228,.5);color:var(--paper)}
+.hero-img{display:block;width:100%}
+.hero-img img{width:100%;height:auto}
+/* Sections */
+section{padding:36px 0 8px}
+h2{font-size:22px;font-weight:900;letter-spacing:-.01em;margin-bottom:6px}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+/* Featured */
+.cards{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 6px;margin:0 -20px;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.card{flex:0 0 46vw;max-width:300px;scroll-snap-align:start}
+.card .cover{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--cardline);aspect-ratio:9/16;background:#131c2e}
+.card .cover img,.card .cover video{width:100%;height:100%;object-fit:cover}
+.card .play{position:absolute;inset:0;width:100%;height:100%;border:none;background:transparent;cursor:pointer}
+.card .play::before{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(11,18,32,.62);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;padding-left:3px;backdrop-filter:blur(2px)}
+.card.playing .play{display:none}
+.card .spin{display:none;position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:4px solid rgba(255,255,255,.25);border-top-color:#fff;animation:sp 0.8s linear infinite;pointer-events:none}
+.card.loading .spin{display:block}
+@keyframes sp{to{transform:rotate(360deg)}}
+.card .iglink{display:inline-block;margin-top:6px;font-size:12.5px;color:var(--muted);border-bottom:1px solid rgba(167,176,191,.4)}
+.card h3{font-size:15px;font-weight:700;margin-top:10px;line-height:1.45}
+.card .d1{font-size:13px;color:var(--gold);margin-top:4px}
+.card .d2{font-size:13px;color:var(--muted)}
+.more{margin-top:12px;font-size:14px}
+.more a{color:var(--gold);border-bottom:1px solid rgba(201,168,106,.5);padding-bottom:1px}
+/* Grouped list */
+.group{background:var(--card);border:1px solid var(--cardline);border-radius:16px;margin-top:14px;overflow:hidden}
+.row{padding:16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:none}
+.row-top{display:flex;align-items:baseline;gap:10px}
+.num{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.08em}
+.row h3{font-size:17px;font-weight:700;flex:1}
+.row .go{color:var(--gold);font-size:13.5px;font-weight:700;white-space:nowrap}
+.row p{color:var(--muted);font-size:13.5px;margin-top:6px}
+.row .pts{color:var(--muted);font-size:13px;margin-top:4px}
+.includes{margin-top:12px;font-size:13px;color:var(--muted)}
+.price-note{margin-top:6px;font-size:13px;color:var(--muted)}
+/* Process */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.step{border-top:1px solid var(--line);padding-top:12px}
+.step .num{display:block;margin-bottom:4px}
+.step h3{font-size:15px;font-weight:700}
+.step p{color:var(--muted);font-size:13px;margin-top:3px}
+/* FAQ */
+.faq .row{padding:14px 16px}
+.faq summary{font-size:15px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--muted);font-size:13.5px;margin-top:8px}
+/* Final CTA */
+.final{position:relative;margin-top:40px;padding:0}
+.final img.bg{width:100%;height:60svh;object-fit:cover}
+.final .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,32,.55),rgba(11,18,32,.82));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 20px}
+.final h2{font-size:26px;margin-bottom:10px}
+.final p{color:#E9E2D2;font-size:14.5px;max-width:480px}
+.final .cta-row{justify-content:center}
+.final .plat{margin-top:18px;font-size:13px;color:var(--muted);line-height:1.9}
+.final .plat a{color:var(--paper);border-bottom:1px solid rgba(244,239,228,.4)}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;margin-top:0}
+footer .b{font-weight:900;font-size:16px}
+footer p{color:var(--muted);font-size:12.5px;margin-top:4px}
+@media(min-width:768px){
+  body{font-size:16px}
+  .hero-inner{padding:48px 20px 40px}
+  .hero h1{font-size:96px}
+  .hero-img{max-width:1080px;margin:0 auto;padding:0 20px}
+  .hero-img img{border-radius:16px}
+  section{padding:64px 0 12px}
+  h2{font-size:32px}
+  .cards{overflow:visible;justify-content:center;padding:20px 0 6px;margin:0}
+  .card{flex:0 1 300px}
+  .group.cols{display:grid;grid-template-columns:1fr 1fr 1fr}
+  .group.cols .row{border-top:none;border-left:1px solid var(--line)}
+  .group.cols .row:first-child{border-left:none}
+  .row h3{font-size:19px}
+  .steps{grid-template-columns:repeat(4,1fr);gap:24px}
+  .final img.bg{height:72vh}
+  .final h2{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="topbar">
+    <span class="brand">如果澳門</span>
+    <a class="dm" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">IG DM 傾合作</a>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">If Macau Vibe · @if_macauvibe</p>
+    <h1>如果<span class="hl">澳門</span></h1>
+    <p class="sub">澳門粵語 3D 腦洞短片，阿豪主演。而家可以為你嘅<b>品牌、門店訂制一集</b>。</p>
+    <div class="stats">抖音 16 集累計播放 <b>逾 150 萬</b><br>最高一集 <b>57.2 萬</b>播放<span class="sep"></span>抖音獲讚 <b>10.4 萬</b></div>
+    <div class="cta-row">
+      <a class="btn btn-y" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">傾訂制合作</a>
+      <a class="btn btn-o" href="#works">睇精選短片</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="assets/hero-bg.jpg?v=5" alt="阿豪喺澳門夜景海濱揮手" width="1206" height="956"></div>
+</header>
+
+<main class="wrap">
+
+  <section id="works">
+    <h2>精選短片</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="cover"><video src="assets/metro.mp4?v=5" poster="assets/metro.jpg?v=5" preload="metadata" playsinline controls></video><button class="play" aria-label="播放：如果返完工搭地鐵被人歧視會發生什麼"></button><span class="spin"></span></div>
+        <h3>如果返完工搭地鐵被人歧視會發生什麼？</h3>
+        <div class="d1">抖音 9.2 萬播放 · 1.3 萬讚</div>
+        <div class="d2">Instagram 18,720 播放 · 1,845 讚</div>
+        <a class="iglink" href="https://www.instagram.com/reel/Dg-VoMJsSbx/" target="_blank" rel="noopener">喺 Instagram 睇 ›</a>
+      </div>
+      <div class="card">
+        <div class="cover"><video src="assets/time.mp4?v=5" poster="assets/time.jpg?v=5" preload="metadata" playsinline controls></video><button class="play" aria-label="播放：如果每打一次飛機，全球時間就倒退1分鐘"></button><span class="spin"></span></div>
+        <h3>如果每打一次飛機，全球時間就倒退1分鐘，會發生什麼？</h3>
+        <div class="d2">Instagram 136,591 播放 · 4,165 讚</div>
+        <a class="iglink" href="https://www.instagram.com/reel/Dg9-0jKMXIO/" target="_blank" rel="noopener">喺 Instagram 睇 ›</a>
+      </div>
+      <div class="card">
+        <div class="cover"><video src="assets/casino.mp4?v=5" poster="assets/casino.jpg?v=5" preload="metadata" playsinline controls></video><button class="play" aria-label="播放：如果澳門賭場執曬笠會點"></button><span class="spin"></span></div>
+        <h3>如果澳門賭場執曬笠會點？</h3>
+        <div class="d2">Instagram 8,620 播放 · 137 讚</div>
+        <a class="iglink" href="https://www.instagram.com/reel/DhC_cFWMoOU/" target="_blank" rel="noopener">喺 Instagram 睇 ›</a>
+      </div>
+    </div>
+    <p class="more">想睇多啲，去 <a href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">@if_macauvibe</a></p>
+    <p class="note">播放與讚數截至 2026 年 12 月 17 日</p>
+  </section>
+
+  <section id="custom">
+    <h2>訂制短片</h2>
+    <div class="group cols">
+      <div class="row">
+        <div class="row-top"><span class="num">01</span><h3>專屬訂制一集</h3><a class="go" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">傾專屬訂制 ›</a></div>
+        <p>為你嘅產品、店舖或者故事度身寫一集，成片交畀你自己出。</p>
+        <div class="pts">劇本你確認咗先製作 · 9:16 豎屏成片連封面圖</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span class="num">02</span><h3>如果澳門頻道合作</h3><a class="go" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">傾頻道合作 ›</a></div>
+        <p>喺 @if_macauvibe 出一集，你嘅品牌自然出現喺故事入面，直接對住我哋嘅觀眾。</p>
+        <div class="pts">喺 @if_macauvibe 發佈 · 劇本你確認咗先製作</div>
+      </div>
+      <div class="row">
+        <div class="row-top"><span class="num">03</span><h3>長期合作</h3><a class="go" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">傾長期合作 ›</a></div>
+        <p>每月固定幾集，等你嘅品牌長期有片出，唔使逐次重新傾。</p>
+        <div class="pts">每月集數事先傾好 · 題材可以圍住你嘅行業度</div>
+      </div>
+    </div>
+    <p class="includes">每集包：劇本、3D 製作、粵語配音、字幕、封面圖。</p>
+    <p class="price-note">收費按集數同要求報價，私訊或者電郵問就得。</p>
+  </section>
+
+  <section id="process">
+    <h2>點樣開始</h2>
+    <div class="steps">
+      <div class="step"><span class="num">01</span><h3>傾想法</h3><p>DM 或電郵講低你嘅產品同目標。</p></div>
+      <div class="step"><span class="num">02</span><h3>劇本</h3><p>你確認咗先製作。</p></div>
+      <div class="step"><span class="num">03</span><h3>製作</h3><p>AI 製作，唔使租場請演員。</p></div>
+      <div class="step"><span class="num">04</span><h3>交片</h3><p>交成片畀你出，或者喺 @if_macauvibe 上片。</p></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>常見問題</h2>
+    <div class="group faq">
+      <div class="row"><details><summary>幾耐交到片？</summary><p>視乎集數同複雜程度，傾嘅時候會講明交片時間，唔會亂應承。</p></details></div>
+      <div class="row"><details><summary>可唔可以改劇本？</summary><p>可以。劇本會畀你睇過，確認咗先開始製作，唔啱就改到啱為止。</p></details></div>
+      <div class="row"><details><summary>片可唔可以喺我自己嘅帳號出？</summary><p>可以。專屬訂制嘅成片交畀你，你自己出；想喺 @if_macauvibe 出就揀頻道合作。</p></details></div>
+      <div class="row"><details><summary>點樣收費？</summary><p>按集數同要求報價，唔喺度寫死一個價。私訊或者電郵講低你想做咩，會覆你報價。</p></details></div>
+    </div>
+  </section>
+
+</main>
+
+<section class="final">
+  <img class="bg" src="assets/cta-rooftop.webp?v=5" alt="阿豪喺天台望住澳門夜景" width="2048" height="1152">
+  <div class="veil">
+    <h2>下一集，可以係你個品牌</h2>
+    <p>講低你想做咩，我哋傾下點樣將佢變成一集《如果澳門》。</p>
+    <div class="cta-row">
+      <a class="btn btn-y" href="https://www.instagram.com/if_macauvibe/" target="_blank" rel="noopener">Instagram 私訊</a>
+      <a class="btn btn-o" href="mailto:afacebreaker@gmail.com">電郵查詢</a>
+    </div>
+    <div class="plat">
+      電郵：<a href="mailto:afacebreaker@gmail.com">afacebreaker@gmail.com</a><br>
+      <a href="https://v.douyin.com/4YgI7VgIMYY/" target="_blank" rel="noopener">抖音 If_macauvibe</a> · TikTok / RedNote：If_macauvibe
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="b">如果澳門 If Macau Vibe</div>
+    <p>澳門粵語 3D 腦洞短片 · 播放與讚數截至 2026 年 12 月 17 日</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.card').forEach(function(card){
+  var v=card.querySelector('video'), b=card.querySelector('.play');
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.card video').forEach(function(o){ if(o!==v){o.pause();} });
+    card.classList.add('playing'); card.classList.add('loading');
+    var p=v.play();
+    if(p&&p.catch){ p.catch(function(){ card.classList.remove('playing'); card.classList.remove('loading'); }); }
+  });
+  v.addEventListener('playing',function(){ card.classList.remove('loading'); });
+  v.addEventListener('waiting',function(){ if(!v.paused){card.classList.add('loading');} });
+  v.addEventListener('error',function(){ card.classList.remove('playing'); card.classList.remove('loading'); },true);
+  v.addEventListener('pause',function(){ card.classList.remove('loading'); if(v.currentTime===0){card.classList.remove('playing');} });
+  v.addEventListener('ended',function(){ card.classList.remove('playing'); card.classList.remove('loading'); v.currentTime=0; });
+});
+</script>
+</body>
+</html>
